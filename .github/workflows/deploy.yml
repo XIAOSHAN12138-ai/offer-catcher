@@ -28,8 +28,6 @@ jobs:
           cache: npm
 
       - run: npm ci
-        env:
-          npm_config_registry: https://registry.npmmirror.com
 
       - run: npm run build
 
